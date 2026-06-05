@@ -1,3 +1,4 @@
+<!-- Data dictionary for pricing analysis -->
 # Data Dictionary — Used Vehicle Pricing Intelligence
 
 ## Dataset Overview
