@@ -5,3 +5,7 @@
 **Faculty Mentor: Satyaki Das | Submitted: 29 April 2026**
 
 Every day, dealers walk into wholesale auctions and place bids on instinct. This project asks a simple question: what if the data could tell you exactly what a car is worth before you bid?
+
+## What We Found
+
+The market is more predictable than dealers think. MMR correlates with final selling price at r = 0.97.
